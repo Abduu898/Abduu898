@@ -40,11 +40,11 @@ Currently exploring **software engineering, cybersecurity, and AI** — with a f
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/Abduu898/LastMetro/pull/3) in [Abduu898/LastMetro](https://github.com/Abduu898/LastMetro)
-2. 💪 Opened PR [#3](https://github.com/Abduu898/LastMetro/pull/3) in [Abduu898/LastMetro](https://github.com/Abduu898/LastMetro)
-3. 🎉 Merged PR [#2](https://github.com/Abduu898/LastMetro/pull/2) in [Abduu898/LastMetro](https://github.com/Abduu898/LastMetro)
-4. 💪 Opened PR [#2](https://github.com/Abduu898/LastMetro/pull/2) in [Abduu898/LastMetro](https://github.com/Abduu898/LastMetro)
-5. 🎉 Merged PR [#2](https://github.com/Abduu898/PeelWork/pull/2) in [Abduu898/PeelWork](https://github.com/Abduu898/PeelWork)
+1. 🎉 Merged PR [#4](https://github.com/Abduu898/LastMetro/pull/4) in [Abduu898/LastMetro](https://github.com/Abduu898/LastMetro)
+2. 💪 Opened PR [#4](https://github.com/Abduu898/LastMetro/pull/4) in [Abduu898/LastMetro](https://github.com/Abduu898/LastMetro)
+3. 🎉 Merged PR [#3](https://github.com/Abduu898/LastMetro/pull/3) in [Abduu898/LastMetro](https://github.com/Abduu898/LastMetro)
+4. 💪 Opened PR [#3](https://github.com/Abduu898/LastMetro/pull/3) in [Abduu898/LastMetro](https://github.com/Abduu898/LastMetro)
+5. 🎉 Merged PR [#2](https://github.com/Abduu898/LastMetro/pull/2) in [Abduu898/LastMetro](https://github.com/Abduu898/LastMetro)
 <!--END_SECTION:activity-->
 
 ---
